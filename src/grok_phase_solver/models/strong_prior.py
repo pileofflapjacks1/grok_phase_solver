@@ -807,7 +807,6 @@ def train_strong_prior(
         "hard_oversample": hard_oversample,
         "use_melgalvis_gen": use_melgalvis_gen,
         "melgalvis_mode": melgalvis_mode,
-        "feature_version": feature_version,
         "seed": seed,
         "train_losses": all_losses,
         "train_mpe_oi": all_mpe,
